@@ -1,0 +1,142 @@
+\documentclass[9pt,a4paper]{extarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{soul}
+\usepackage{pdfpages}
+\usepackage{bookmark}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{parskip}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!80!black,
+    pdfborder={0 0 0},
+    bookmarksnumbered=true
+}
+
+\begin{document}
+
+\vspace*{2cm}
+\begin{center}
+{\fontsize{22}{26}\selectfont \textbf{Solicitud de Convalidación}}\\[1cm]
+{\fontsize{16}{20}\selectfont \textbf{Asignatura a Convalidar:}}\\[0.1cm]
+{\fontsize{14}{18}\selectfont {{RAMO_DESTINO_NOMBRE}} ({{RAMO_DESTINO_SIGLA}})}\\[0.4cm]
+{\fontsize{14}{18}\selectfont \textbf{Asignaturas Base ({{UNIVERSIDAD_ORIGEN}}):}}\\[0.1cm]
+{\large {{RAMO_BASE_1}} ({{SIGLA_BASE_1}})}\\
+% {\large {{RAMO_BASE_2}} ({{SIGLA_BASE_2}})} % Descomentar si hay más de un ramo base
+\end{center}
+
+\vspace{1.5cm}
+
+\renewcommand{\contentsname}{Índice}
+\tableofcontents
+
+\newpage
+
+\section{Identificación y Cuadro Comparativo General}
+
+El propósito de este documento es solicitar la convalidación de la asignatura ``{{RAMO_DESTINO_NOMBRE}}'' ({{RAMO_DESTINO_SIGLA}}). Mi solicitud se fundamenta en la experiencia real y los contenidos que aprendí en ``{{RAMO_BASE_1}}'' ({{SIGLA_BASE_1}}) % y ``{{RAMO_BASE_2}}'' ({{SIGLA_BASE_2}}) 
+en la {{UNIVERSIDAD_ORIGEN}}. Al juntar los conocimientos, las competencias teóricas y el trabajo práctico superan los requisitos, aportando más de {{HORAS_TOTALES}} horas cronológicas de trabajo directo. Además, a través de estas experiencias se cubren íntegramente todos los contenidos y resultados de aprendizaje del curso.
+\vspace{0.5cm}
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{@{}l X X@{}}
+\toprule
+\textbf{Parámetro} & \textbf{PUCV ({{RAMO_DESTINO_SIGLA}})} & \textbf{{{UNIVERSIDAD_ORIGEN}} ({{SIGLA_BASE_1}})} \\
+\midrule
+\textbf{Nombre} & {{RAMO_DESTINO_NOMBRE}} & {{RAMO_BASE_1}} \\ \midrule
+\textbf{Créditos} & {{CREDITOS_DESTINO}} & {{CREDITOS_ORIGEN}} \\ \midrule
+\textbf{Horas Totales} & {{HORAS_PEDAGOGICAS_DESTINO}} & {{HORAS_CRONOLOGICAS_ORIGEN}} \\ \midrule
+\textbf{Horas Prácticas/Lab.} & {{HORAS_LAB_DESTINO}} & {{HORAS_LAB_ORIGEN}} \\ \midrule
+\textbf{Modalidad} & {{MODALIDAD_DESTINO}} & {{MODALIDAD_ORIGEN}} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\vspace{0.5cm}
+\subsection*{Aclaración sobre Carga Horaria Práctica Real}
+
+{{AÑADIR_ACLARACION_SI_ES_NECESARIA_O_BORRAR_SECCION}}
+
+\vspace{1cm}
+
+
+\section{Comparación de Contenidos Temáticos}
+
+La siguiente tabla detalla cómo los contenidos exigidos fueron cubiertos por las asignaturas base, indicando el trabajo práctico o teórico correspondiente en cada unidad. La marca \textbf{(100\%)} indica explícitamente que los requerimientos de la PUCV fueron cubiertos de forma integral y total en las asignaturas base.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{@{}X X X@{}}
+\toprule
+\textbf{Contenido Programático {{RAMO_DESTINO_SIGLA}} (PUCV)} & \textbf{Fundamento Teórico Cátedra {{UNIVERSIDAD_ORIGEN}}} & \textbf{Referencia de Evidencia Práctica ({{UNIVERSIDAD_ORIGEN}})} \\
+\midrule
+
+% REGLA ESTRICTA DE REDACCIÓN (Sin exageraciones):
+% Usa verbos y lenguaje técnico real. Ejemplo: "Medición empírica", "verificación", "uso de instrumentación". NO uses: "alta tensión", "experto", "exhaustivo", "estricto".
+
+Unidad 1: {{NOMBRE_UNIDAD}}. \textbf{(100\%)} &
+\textbf{{{SIGLA_BASE_1}}:} {{FUNDAMENTO_TEORICO}}. &
+{{DESCRIPCION_PRACTICA_OBJETIVA}}. \newline \hyperref[target:referencia1]{Guía/Documento (Secciones X, Y)} \\ \midrule
+
+% {{AGREGAR_MAS_UNIDADES_AQUI}}
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\newpage
+\section{Comparación de Resultados de Aprendizaje}
+
+La siguiente tabla muestra cómo los resultados de aprendizaje esperados se desarrollaron y evaluaron mediante las actividades teóricas y de laboratorio en la institución de origen.
+
+\begin{table}[H]
+\centering
+\renewcommand{\arraystretch}{1.5}
+\begin{tabularx}{\textwidth}{@{}X X X@{}}
+\toprule
+\textbf{Competencia {{RAMO_DESTINO_SIGLA}} (PUCV)} & \textbf{Modelo de Evaluación Cátedra {{UNIVERSIDAD_ORIGEN}}} & \textbf{Evidencia de Evaluación Práctica ({{UNIVERSIDAD_ORIGEN}})} \\
+\midrule
+
+\textbf{A.1:} {{NOMBRE_COMPETENCIA}}. \textbf{(100\%)} &
+{{MODELO_EVALUACION}}. &
+{{DESCRIPCION_EVALUACION_OBJETIVA}}. \newline \hyperref[target:referencia_eval1]{Certamen/Rúbrica (Secciones X, Y)} \\ \midrule
+
+% {{AGREGAR_MAS_COMPETENCIAS_AQUI}}
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\vspace{1cm}
+\section{Programas de Asignatura y Guías de Apoyo}
+
+A continuación se adjuntan los programas oficiales y guías que respaldan esta solicitud. Los documentos están enlazados en las tablas anteriores para facilitar su revisión directa.
+
+% -------------------------
+% PROGRAMA DESTINO
+% -------------------------
+% \includepdf[pages=-,addtotoc={1,subsection,2,Programa Oficial {{RAMO_DESTINO_SIGLA}} (PUCV),target:prog_destino}]{pdf/programa_destino.pdf}
+
+% -------------------------
+% PROGRAMA ORIGEN
+% -------------------------
+% \includepdf[pages=-,addtotoc={1,subsection,2,Programa Oficial {{SIGLA_BASE_1}} ({{UNIVERSIDAD_ORIGEN}}),target:prog_origen}]{pdf/programa_origen.pdf}
+
+% -------------------------
+% EVIDENCIAS Y GUÍAS (Repetir según necesidad)
+% -------------------------
+% \includepdf[pages=-,addtotoc={1,subsection,2,Guía Lab 1 - {{NOMBRE_GUIA}},target:referencia1}]{pdf/guia_1.pdf}
+
+\end{document}
